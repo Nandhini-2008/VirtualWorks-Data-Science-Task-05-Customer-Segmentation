@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints & temporary test notebooks
+.ipynb_checkpoints/
+executed_check.ipynb
+
+# Environment variables & secrets
+.env
+.env.*
+
+# OS & temporary editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+~$*.docx
+.vscode/
+.idea/
